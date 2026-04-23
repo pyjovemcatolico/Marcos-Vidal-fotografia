@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Marcos Vidal Fotografia — Ensaios, casamentos e retratos que contam histórias únicas. Fotógrafo profissional com mais de 10 anos de experiência." />
+  <meta name="keywords" content="fotógrafo profissional, ensaios fotográficos, fotografia de casamento, retratos, fotografia urbana" />
+  <meta name="author" content="Marcos Vidal" />
+  <meta property="og:title" content="Marcos Vidal — Fotografia" />
+  <meta property="og:description" content="Capturando momentos únicos há mais de 10 anos." />
+  <meta property="og:type" content="website" />
+  <title>Marcos Vidal — Fotografia</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-name">Marcos Vidal</span>
+        <span class="logo-sub">Fotografia</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Menu principal">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#portfolio" class="nav-link">Portfólio</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#depoimentos" class="nav-link">Depoimentos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-nav">
+      <a href="#inicio" class="mobile-link">Início</a>
+      <a href="#portfolio" class="mobile-link">Portfólio</a>
+      <a href="#sobre" class="mobile-link">Sobre</a>
+      <a href="#servicos" class="mobile-link">Serviços</a>
+      <a href="#depoimentos" class="mobile-link">Depoimentos</a>
+      <a href="#contato" class="mobile-link">Contato</a>
+    </nav>
+  </div>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="inicio">
+    <!-- Slideshow de fundo -->
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1800&q=80')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=1800&q=80')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1800&q=80')"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=1800&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Fotografia Profissional</p>
+      <h1 class="hero-title reveal-up delay-1">Capturando<br /><em>momentos únicos</em></h1>
+      <p class="hero-desc reveal-up delay-2">Cada clique é uma história. Cada enquadramento, uma emoção perpetuada para sempre.</p>
+      <div class="hero-actions reveal-up delay-3">
+        <a href="#portfolio" class="btn btn-primary">Ver Portfólio</a>
+        <a href="#contato" class="btn btn-ghost">Fale Comigo</a>
+      </div>
+    </div>
+
+    <!-- Indicadores de slide -->
+    <div class="slide-indicators">
+      <button class="slide-dot active" data-index="0" aria-label="Slide 1"></button>
+      <button class="slide-dot" data-index="1" aria-label="Slide 2"></button>
+      <button class="slide-dot" data-index="2" aria-label="Slide 3"></button>
+      <button class="slide-dot" data-index="3" aria-label="Slide 4"></button>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>Rolar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NÚMEROS / STATS
+  ============================================================ -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat reveal-up">
+        <strong class="stat-num" data-count="10">0</strong><span>+</span>
+        <p>Anos de experiência</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal-up delay-1">
+        <strong class="stat-num" data-count="840">0</strong><span>+</span>
+        <p>Sessões realizadas</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal-up delay-2">
+        <strong class="stat-num" data-count="320">0</strong><span>+</span>
+        <p>Casamentos eternizados</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat reveal-up delay-3">
+        <strong class="stat-num" data-count="98">0</strong><span>%</span>
+        <p>Clientes satisfeitos</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PORTFÓLIO
+  ============================================================ -->
+  <section class="portfolio" id="portfolio">
+    <div class="section-header reveal-up">
+      <p class="section-eyebrow">Meu trabalho</p>
+      <h2 class="section-title">Portfólio</h2>
+      <p class="section-desc">Uma seleção das histórias que tive a honra de registrar.</p>
+    </div>
+
+    <!-- Filtros de categoria -->
+    <div class="filters reveal-up">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="casamento">Casamento</button>
+      <button class="filter-btn" data-filter="retrato">Retratos</button>
+      <button class="filter-btn" data-filter="natureza">Natureza</button>
+      <button class="filter-btn" data-filter="urbano">Urbano</button>
+    </div>
+
+    <!-- Grid de fotos -->
+    <div class="gallery-grid" id="galleryGrid">
+
+      <div class="gallery-item tall" data-category="casamento">
+        <img data-src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Casal durante cerimônia de casamento ao ar livre" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Casamento</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="retrato">
+        <img data-src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&q=80" alt="Retrato masculino com luz natural" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Retrato</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="natureza">
+        <img data-src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80" alt="Paisagem natural ao entardecer" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Natureza</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item wide" data-category="casamento">
+        <img data-src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1200&q=80" alt="Casal em momento romântico no altar" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Casamento</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item tall" data-category="retrato">
+        <img data-src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800&q=80" alt="Retrato feminino com expressão marcante" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Retrato</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="urbano">
+        <img data-src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80" alt="Cena urbana com arquitetura moderna" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Urbano</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="natureza">
+        <img data-src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80" alt="Floresta densa com raios de sol" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Natureza</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="casamento">
+        <img data-src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&q=80" alt="Detalhes do vestido de noiva" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Casamento</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item wide" data-category="urbano">
+        <img data-src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1200&q=80" alt="Panorama urbano ao entardecer" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Urbano</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="retrato">
+        <img data-src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80" alt="Retrato artístico com iluminação dramática" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Retrato</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item tall" data-category="natureza">
+        <img data-src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=800&q=80" alt="Cachoeira em meio à vegetação nativa" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Natureza</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-category="casamento">
+        <img data-src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80" alt="Buquê de flores da noiva" class="lazy" />
+        <div class="gallery-overlay">
+          <span class="gallery-cat">Casamento</span>
+          <button class="gallery-zoom" aria-label="Ampliar imagem"><i class="ph ph-magnifying-glass-plus"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SOBRE
+  ============================================================ -->
+  <section class="sobre" id="sobre">
+    <div class="sobre-inner">
+      <div class="sobre-image reveal-left">
+        <div class="sobre-img-frame">
+          <img src="https://images.unsplash.com/photo-1607346256330-dee7af15f7c5?w=700&q=80" alt="Marcos Vidal, fotógrafo profissional" />
+        </div>
+        <div class="sobre-badge">
+          <strong>10+</strong>
+          <span>anos de<br>experiência</span>
+        </div>
+      </div>
+
+      <div class="sobre-content reveal-right">
+        <p class="section-eyebrow">Sobre mim</p>
+        <h2 class="section-title">Luz, Emoção<br /><em>e Verdade</em></h2>
+        <p class="sobre-text">
+          Sou Marcos Vidal — fotógrafo apaixonado por contar histórias através de imagens. Nascido no coração do Brasil e formado pelas ruas, pelas florestas e pelas celebrações da vida, desenvolvi um olhar que busca o instante genuíno: aquele segundo em que tudo se alinha.
+        </p>
+        <p class="sobre-text">
+          Com mais de uma década de experiência, já fotografei casamentos nas serras de Minas, retratos em estúdios de São Paulo e paisagens do Cerrado ao Pantanal. Minha filosofia é simples: a fotografia deve emocionar antes de impressionar.
+        </p>
+        <div class="sobre-tags">
+          <span class="tag">Luz Natural</span>
+          <span class="tag">Fotojornalismo</span>
+          <span class="tag">Pós-produção Artística</span>
+          <span class="tag">Médio Formato</span>
+        </div>
+        <a href="#contato" class="btn btn-primary">Agendar uma conversa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVIÇOS
+  ============================================================ -->
+  <section class="servicos" id="servicos">
+    <div class="section-header reveal-up">
+      <p class="section-eyebrow">O que ofereço</p>
+      <h2 class="section-title">Serviços</h2>
+      <p class="section-desc">Cada serviço é entregue com dedicação total e edição artesanal.</p>
+    </div>
+
+    <div class="servicos-grid">
+
+      <div class="servico-card reveal-up">
+        <div class="servico-icon"><i class="ph ph-heart"></i></div>
+        <h3>Casamentos</h3>
+        <p>Cobertura completa do seu grande dia — da preparação à festa. Entrego emoção em cada quadro.</p>
+        <ul class="servico-list">
+          <li><i class="ph ph-check"></i> Cobertura de até 12h</li>
+          <li><i class="ph ph-check"></i> 400+ fotos editadas</li>
+          <li><i class="ph ph-check"></i> Galeria online privada</li>
+          <li><i class="ph ph-check"></i> Álbum físico opcional</li>
+        </ul>
+        <p class="servico-preco">A partir de <strong>R$ 4.500</strong></p>
+        <a href="#contato" class="btn btn-outline">Solicitar orçamento</a>
+      </div>
+
+      <div class="servico-card featured reveal-up delay-1">
+        <div class="servico-badge">Popular</div>
+        <div class="servico-icon"><i class="ph ph-user-circle"></i></div>
+        <h3>Ensaios e Retratos</h3>
+        <p>Sessões individuais, de casal ou família em locações externas ou estúdio, com luz e direção profissional.</p>
+        <ul class="servico-list">
+          <li><i class="ph ph-check"></i> 2h de sessão</li>
+          <li><i class="ph ph-check"></i> 80+ fotos editadas</li>
+          <li><i class="ph ph-check"></i> 2 locações à sua escolha</li>
+          <li><i class="ph ph-check"></i> Direção de poses</li>
+        </ul>
+        <p class="servico-preco">A partir de <strong>R$ 1.200</strong></p>
+        <a href="#contato" class="btn btn-primary">Solicitar orçamento</a>
+      </div>
+
+      <div class="servico-card reveal-up delay-2">
+        <div class="servico-icon"><i class="ph ph-buildings"></i></div>
+        <h3>Fotografia Comercial</h3>
+        <p>Imagens institucionais, produtos, equipes e eventos corporativos que elevam a identidade da sua marca.</p>
+        <ul class="servico-list">
+          <li><i class="ph ph-check"></i> Briefing personalizado</li>
+          <li><i class="ph ph-check"></i> Licença comercial inclusa</li>
+          <li><i class="ph ph-check"></i> Entrega em alta resolução</li>
+          <li><i class="ph ph-check"></i> NF disponível</li>
+        </ul>
+        <p class="servico-preco">A partir de <strong>R$ 2.800</strong></p>
+        <a href="#contato" class="btn btn-outline">Solicitar orçamento</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DEPOIMENTOS
+  ============================================================ -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="section-header reveal-up">
+      <p class="section-eyebrow">Histórias reais</p>
+      <h2 class="section-title">O que dizem<br /><em>meus clientes</em></h2>
+    </div>
+
+    <div class="slider-wrapper reveal-up">
+      <div class="slider-track" id="sliderTrack">
+
+        <div class="depo-card">
+          <div class="depo-stars">
+            <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+          </div>
+          <blockquote>"O Marcos capturou cada emoção do nosso casamento de uma forma que não consigo descrever em palavras. Cada foto parece uma pintura. Recomendo de olhos fechados."</blockquote>
+          <div class="depo-author">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Ana e Ricardo" />
+            <div>
+              <strong>Ana & Ricardo</strong>
+              <span>Casamento — Belo Horizonte</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">
+            <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+          </div>
+          <blockquote>"Fiz um ensaio de gestante e chorei ao ver as fotos. A sensibilidade do Marcos é única. Ele tem um talento raro de te deixar completamente à vontade na frente da câmera."</blockquote>
+          <div class="depo-author">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Fernanda Souza" />
+            <div>
+              <strong>Fernanda Souza</strong>
+              <span>Ensaio de Gestante — Goiânia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">
+            <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+          </div>
+          <blockquote>"Contratamos para o evento corporativo da empresa e ficamos impressionados com o profissionalismo e a qualidade do resultado. As fotos da equipe ficaram incríveis."</blockquote>
+          <div class="depo-author">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Carlos Mendes" />
+            <div>
+              <strong>Carlos Mendes</strong>
+              <span>Fotografia Corporativa — São Paulo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depo-card">
+          <div class="depo-stars">
+            <i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i><i class="ph ph-star-fill"></i>
+          </div>
+          <blockquote>"Melhor decisão do nosso casamento foi contratar o Marcos. Ele é discreto, criativo e entrega imagens que vão durar para sempre. Família toda amou o álbum."</blockquote>
+          <div class="depo-author">
+            <img src="https://images.unsplash.com/photo-1491349174775-aaaefdd81942?w=100&q=80" alt="Juliana e Pedro" />
+            <div>
+              <strong>Juliana & Pedro</strong>
+              <span>Casamento — Brasília</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="slider-controls">
+        <button class="slider-btn prev" id="sliderPrev" aria-label="Depoimento anterior"><i class="ph ph-caret-left"></i></button>
+        <div class="slider-dots" id="sliderDots"></div>
+        <button class="slider-btn next" id="sliderNext" aria-label="Próximo depoimento"><i class="ph ph-caret-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTATO
+  ============================================================ -->
+  <section class="contato" id="contato">
+    <div class="contato-inner">
+
+      <div class="contato-info reveal-left">
+        <p class="section-eyebrow">Entre em contato</p>
+        <h2 class="section-title">Vamos criar<br /><em>juntos</em></h2>
+        <p class="contato-desc">Estou disponível para novos projetos e adoraria ouvir sobre o seu. Me envie uma mensagem e responderei em até 24 horas.</p>
+
+        <div class="contato-items">
+          <a href="mailto:contato@marcosvidal.com.br" class="contato-item">
+            <i class="ph ph-envelope-simple"></i>
+            <span>contato@marcosvidal.com.br</span>
+          </a>
+          <a href="https://wa.me/5562999999999" target="_blank" rel="noopener noreferrer" class="contato-item">
+            <i class="ph ph-whatsapp-logo"></i>
+            <span>(62) 99999-9999</span>
+          </a>
+          <div class="contato-item">
+            <i class="ph ph-map-pin"></i>
+            <span>Goiânia, GO — Brasil</span>
+          </div>
+        </div>
+
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="ph ph-instagram-logo"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="ph ph-facebook-logo"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><i class="ph ph-youtube-logo"></i></a>
+          <a href="#" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="ph ph-linkedin-logo"></i></a>
+        </div>
+      </div>
+
+      <div class="contato-form reveal-right">
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Nome *</label>
+              <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail *</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="servico">Tipo de serviço</label>
+            <select id="servico" name="servico">
+              <option value="">Selecione um serviço</option>
+              <option value="casamento">Casamento</option>
+              <option value="ensaio">Ensaio / Retrato</option>
+              <option value="evento">Evento Corporativo</option>
+              <option value="natureza">Fotografia de Natureza</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte-me sobre o seu projeto, data desejada e qualquer detalhe importante..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span>Enviar mensagem</span>
+            <i class="ph ph-paper-plane-tilt"></i>
+          </button>
+          <p class="form-note">* Campos obrigatórios. Responderei em até 24 horas.</p>
+        </form>
+
+        <!-- Feedback de sucesso -->
+        <div class="form-success" id="formSuccess" hidden>
+          <i class="ph ph-check-circle"></i>
+          <h3>Mensagem enviada!</h3>
+          <p>Obrigado pelo contato. Responderei em breve.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="nav-logo">
+          <span class="logo-name">Marcos Vidal</span>
+          <span class="logo-sub">Fotografia</span>
+        </a>
+        <p>Capturando momentos únicos desde 2014.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="#inicio">Início</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato">Contato</a>
+      </div>
+
+      <div class="footer-services">
+        <h4>Serviços</h4>
+        <a href="#servicos">Casamentos</a>
+        <a href="#servicos">Ensaios</a>
+        <a href="#servicos">Corporativo</a>
+        <a href="#servicos">Natureza</a>
+      </div>
+
+      <div class="footer-social">
+        <h4>Redes Sociais</h4>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          <a href="#" class="social-link" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="ph ph-youtube-logo"></i></a>
+          <a href="#" class="social-link" aria-label="Facebook"><i class="ph ph-facebook-logo"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Marcos Vidal Fotografia. Todos os direitos reservados.</p>
+      <p>Desenvolvido por <i class="ph ph-heart-fill" style="color: var(--accent-red)"></i> Veritas Web</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       LIGHTBOX
+  ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagem" hidden>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar"><i class="ph ph-x"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Imagem anterior"><i class="ph ph-caret-left"></i></button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Próxima imagem"><i class="ph ph-caret-right"></i></button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+    <i class="ph ph-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
